@@ -1,14 +1,14 @@
 {
  "buybacks.csv": {
-  "fetched_utc": "2026-12-04T09:44:24Z",
-  "sha256": "e4e15351248fa4831af8264cc612fae6366556fdc42c46601c60cf4ce168c78c",
+  "fetched_utc": "2026-12-04T19:08:30Z",
+  "sha256": "c0a333f6e4985cbe09ffaa0aa723ede22b895445663b3407243459f96296cc3a",
   "urls": [
    "https://archival-rpc.mainnet.fastnear.com query view_account"
   ]
  },
  "epochs.csv": {
-  "fetched_utc": "2026-12-04T09:44:24Z",
-  "sha256": "e70d94af05d69a8028a13eb658e23b6839c879da5057f6b3ad8724b6a59a5b54",
+  "fetched_utc": "2026-12-04T19:08:30Z",
+  "sha256": "24f6a6c6712fefb27bced22f953f65cb2c4b0026529a812f2f6532241e4bb6c7",
   "urls": [
    "https://archival-rpc.mainnet.fastnear.com block",
    "https://mainnet.neardata.xyz/v0/block/{h}/headers"
@@ -61,8 +61,8 @@
   ]
  },
  "wallet_history.csv": {
-  "fetched_utc": "2026-12-04T09:48:01Z",
-  "sha256": "2ea03cb8191dfb96860a1488b4aab2da3702e6ff16e7fd08beaf3afef5bf770a",
+  "fetched_utc": "2026-12-04T19:12:12Z",
+  "sha256": "bc400d3190299f8981c57b2fded06ac9c075465cabcfc3d17a64b4d859149c3f",
   "urls": [
    "https://tx.main.fastnear.com/v0/account",
    "https://tx.main.fastnear.com/v0/transactions"
